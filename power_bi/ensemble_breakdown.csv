@@ -1,0 +1,3 @@
+Component,Weight,Description
+Collaborative Filtering,60,Personalized recommendations based on customer similarity
+Apriori Rules,40,Product associations based on buying patterns

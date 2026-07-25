@@ -1,0 +1,7 @@
+metric,value
+Apriori Rules,243
+CF Customers,98666
+CF Products,32951
+Hybrid Recommendations,500
+Average Ensemble Score,0.001
+Fusion Strategy,60% CF + 40% Apriori

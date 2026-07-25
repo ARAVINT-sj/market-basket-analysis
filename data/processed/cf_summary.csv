@@ -1,0 +1,7 @@
+metric,value
+Customers,"98,666"
+Products,"32,951"
+Interactions,"102,425"
+Latent Factors,8
+RMSE,0.1012
+Sparsity %,100.0
